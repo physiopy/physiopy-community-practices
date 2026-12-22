@@ -21,7 +21,7 @@ We meet virtually on zoom the third Thursday of every month at 16:00 UTC. To rec
 
 All the content of these Community Practices guidelines was compiled and reviewed by the authors cited below, presented in alphabetical order, who have also approved the current version presented on this website. 
 
-Johanna Bayer<sup>1</sup>, Roza G. Bayrak<sup>2</sup>, Rebecca G. Clements<sup>3,4</sup>, Ian D. Driver<sup>5</sup>, Inês Esteves<sup>6</sup>, Patrícia Figueiredo<sup>6</sup>, Daniel R. Glen<sup>7</sup>, Sarah E. Goodale<sup>8</sup>, Mary Miedema<sup>9</sup>, Stefano Moia<sup>10</sup>, Kevin Murphy<sup>5</sup>, Marie-Eve Piccard<sup>11</sup>, Joana Pinto<sup>12</sup>, Rachael C. Stickland<sup>13</sup>, Kristina M. Zvolanek<sup>3,4</sup>
+Johanna Bayer<sup>1</sup>, Roza G. Bayrak<sup>2</sup>, Molly G. Bright<sup>3,4</sup>, Rebecca G. Clements<sup>3,4</sup>, Ian D. Driver<sup>5</sup>, Inês Esteves<sup>6</sup>, Patrícia Figueiredo<sup>6</sup>, Daniel R. Glen<sup>7</sup>, Sarah E. Goodale<sup>8</sup>, Lars Kasper<sup>14</sup>, Mary Miedema<sup>9</sup>, Stefano Moia<sup>10</sup>, Kevin Murphy<sup>5</sup>, Marie-Eve Piccard<sup>11</sup>, Joana Pinto<sup>12</sup>, Rachael C. Stickland<sup>13</sup>, Kristina M. Zvolanek<sup>3,4</sup>
 
 1. Donders Institute for Brain, Cognition and Behaviour, Radboud University, Nijmegen, Gelderland
 2. Computer Science, Vanderbilt University, Nashville, TN USA, 37235; 
@@ -34,7 +34,8 @@ Johanna Bayer<sup>1</sup>, Roza G. Bayrak<sup>2</sup>, Rebecca G. Clements<sup>3
 10. Department of Cognitive Neuroscience, faculty of Psychology and Neuroscience, Maastricht University, Maastricht, 6211 KL, Limburg, The Netherlands; 
 11. Département Psychologie, Faculté des arts et des sciences, Université de Montréal, Montreal, H3C 3J7, Quebec, Canada Centre de Recherche de l’Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montreal, H3W 1W4, Quebec, Canada; 
 12. Institute of Biomedical Engineering Department of Engineering Science, University of Oxford, Oxford, United Kingdom; 
-13. The Alan Turing Institute; 
+13. The University of Birmingham, Birmingham, United Kingdom
+14. Toronto Neuroimaging Facility, Department of Psychology, University of Toronto, 325 Huron Street, Toronto, M5S 3J7, Ontario, Canada
 
 
 ## Contributors ✨
