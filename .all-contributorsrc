@@ -1,5 +1,5 @@
 {
-  "projectName": "physiopy-community-guidelines",
+  "projectName": "physiopy-community-practices",
   "projectOwner": "physiopy",
   "repoType": "github",
   "repoHost": "https://github.com",
@@ -181,8 +181,19 @@
         "question",
         "review"
       ]
+    },
+    {
+      "login": "BrightMG",
+      "name": "Molly Bright",
+      "avatar_url": "https://avatars.githubusercontent.com/u/32640425?v=4",
+      "profile": "http://brightlab.northwestern.edu",
+      "contributions": [
+        "ideas",
+        "review"
+      ]
     }
   ],
   "contributorsPerLine": 7,
-  "linkToUsage": false
+  "linkToUsage": false,
+  "commitType": "docs"
 }
