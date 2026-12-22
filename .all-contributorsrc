@@ -191,6 +191,16 @@
         "ideas",
         "review"
       ]
+    },
+    {
+      "login": "mrikasper",
+      "name": "Lars Kasper",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13321311?v=4",
+      "profile": "https://mrikasper.github.io",
+      "contributions": [
+        "ideas",
+        "review"
+      ]
     }
   ],
   "contributorsPerLine": 7,
