@@ -23,7 +23,7 @@ physiopy-community-guidelines
 [![Auto Release](https://img.shields.io/badge/release-auto.svg?colorA=888888&colorB=9B065A&label=auto)](https://github.com/intuit/auto)
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-15-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-16-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 > If you use ``physiopy-community-guidelines`` in your work, please support it by citing the zenodo DOI of the version you used. You can find the latest version [here](https://doi.org/10.5281/zenodo.3470091)
@@ -62,6 +62,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
     </tr>
     <tr>
       <td align="center" valign="top" width="14.28%"><a href="http://brightlab.northwestern.edu"><img src="https://avatars.githubusercontent.com/u/32640425?v=4&size=100" width="100px" height="100px" alt="Molly Bright"/><br /><sub><b>Molly Bright</b></sub></a><br /><a href="#ideas-BrightMG" title="Ideas, Planning, & Feedback">🤔</a> <a href="https://github.com/physiopy/physiopy-community-practices/pulls?q=is%3Apr+reviewed-by%3ABrightMG" title="Reviewed Pull Requests">👀</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://mrikasper.github.io"><img src="https://avatars.githubusercontent.com/u/13321311?v=4&size=100" width="100px" height="100px" alt="Lars Kasper"/><br /><sub><b>Lars Kasper</b></sub></a><br /><a href="#ideas-mrikasper" title="Ideas, Planning, & Feedback">🤔</a> <a href="https://github.com/physiopy/physiopy-community-practices/pulls?q=is%3Apr+reviewed-by%3Amrikasper" title="Reviewed Pull Requests">👀</a></td>
     </tr>
   </tbody>
 </table>
