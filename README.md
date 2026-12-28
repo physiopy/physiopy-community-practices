@@ -34,6 +34,19 @@ physiopy-community-guidelines
 
 This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
 
+## Preview the documentation locally
+
+From the repository root, activate a fresh Python virtual environment and run
+
+```sh
+python -m pip install -r docs/requirements.txt
+python -m sphinx -b html docs/source docs/_build/html
+```
+
+Open `docs/_build/html/index.html` in a browser. After editing a page in `docs/source`, rerun the Sphinx command and refresh the page.
+
+See also [Building documentation in the Physiopy contributor guide](https://physiopy.github.io/contributors-guide/documentation/building/).
+
 ## Contributors ✨
 
 Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
